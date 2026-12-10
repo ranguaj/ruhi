@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b16">
+  <title>RUHI — Her Little Universe</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div id="welcome" class="welcome">
+    <p class="eyebrow">A tiny universe has been waiting for you</p>
+    <h1>WHO GOES THERE?</h1>
+    <p>Only one person belongs here...</p>
+    <button id="enterBtn" class="btn">IT'S RUHI, OBVIOUSLY 😎</button>
+  </div>
+
+  <main id="site" class="hidden">
+    <header class="topbar"><a href="#" class="logo">R<span>U</span>HI ✦</a><span>HER LITTLE UNIVERSE</span></header>
+    <section class="hero section">
+      <p class="eyebrow">A website made just for you</p>
+      <h1>Hey, <span>Ruhi.</span></h1>
+      <p class="lead">Some people make ordinary days feel like stories worth keeping. You're one of them.</p>
+      <a class="btn" href="#memories">Explore your universe ↓</a>
+        <div class="orbit">♡</div>
+    </section>
+
+    <section class="section" id="memories">
+      <p class="eyebrow">A few things worth saying</p><h2>You're a whole <span>vibe.</span></h2>
+      <div class="cards">
+        <article class="card"><b>01 / THE ENERGY</b><h3>Unmatched chaos</h3><p>You somehow turn the most random moments into the funniest memories.</p></article>
+        <article class="card"><b>02 / THE HEART</b><h3>Rare kind of human</h3><p>Under all the jokes, there's a person I'm genuinely lucky to know.</p></article>
+        <article class="card"><b>03 / THE FRIENDSHIP</b><h3>One of a kind</h3><p>No perfect words needed. I'm just glad our paths crossed.</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">The evidence 📸</p><h2>Our little <span>gallery.</span></h2>
+      <p class="muted">Replace the sample image boxes with your own photos in the assets folder.</p>
+      <div class="gallery">
+        <figure><img src="assets/ruhi1.jpg" alt="Ruhi photo" onerror="this.parentElement.classList.add('placeholder');this.remove()"><figcaption>Ruhi being Ruhi ✨</figcaption></figure>
+        <figure><img src="assets/ruhi2.jpg" alt="Another Ruhi photo" onerror="this.parentElement.classList.add('placeholder');this.remove()"><figcaption>Main character energy</figcaption></figure>
+        <figure><img src="assets/together1.jpg" alt="Photo together" onerror="this.parentElement.classList.add('placeholder');this.remove()"><figcaption>The duo 🤝</figcaption></figure>
+        <figure><img src="assets/together2.jpg" alt="Another photo together" onerror="this.parentElement.classList.add('placeholder');this.remove()"><figcaption>Core memory</figcaption></figure>
+        <figure><img src="assets/together3.jpg" alt="Another memory together" onerror="this.parentElement.classList.add('placeholder');this.remove()"><figcaption>Unforgettable</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section music">
+      <p class="eyebrow">Press play when you're ready</p><h2>A soundtrack for <span>you.</span></h2>
+      <div class="card audio-card"><label>🎵 Our song <audio controls src="assets/song.mp3"></audio></label><label>🎙️ A voice note from me <audio controls src="assets/my-voice.mp3"></audio></label></div>
+      <p class="tiny">Add your own MP3 files to the assets folder. Audio starts only when you press play.</p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Let's test this friendship</p><h2>How well do you know <span>us?</span></h2>
+      <div class="card quiz"><p id="question">Ready for the friendship quiz?</p><div id="answers" class="answers"></div><p id="quizFeedback" class="feedback"></p><button id="nextQuestion" class="btn">Start quiz</button></div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Public service announcement</p><h2>The <span>Roast Zone.</span> 🔥</h2>
+      <div class="card roast"><p id="roastText">Ruhi's loading... even her brain has a buffering screen.</p><button id="roastBtn" class="btn">Roast me again</button></div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Top secret</p><h2>A message <span>for you.</span></h2>
+      <div class="card secret"><p id="secretText">Tap below. This message is classified.</p><button id="secretBtn" class="btn">Unlock secret 💌</button></div>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Choose your gift</p><h2>Little <span>surprises.</span></h2>
+      <div class="gift-row"><button class="gift" data-message="A giant virtual hug. No refunds. 🫂">🎁<span>Open gift 1</span></button><button class="gift" data-message="You are appreciated more than you know. 💗">💝<span>Open gift 2</span></button><button class="gift" data-message="Official certificate: Professional troublemaker, world-class friend. 🏆">🏆<span>Open gift 3</span></button></div>
+      <p id="giftMessage" class="feedback"></p>
+    </section>
+
+    <section class="section">
+      <p class="eyebrow">Little moments, big memories</p><h2>Our <span>timeline.</span></h2>
+      <div class="timeline">
+        <article><b>THE BEGINNING</b><p>When a simple hello started becoming a story.</p></article>
+        <article><b>THE LAUGHTER</b><p>All those random conversations and jokes that never get old.</p></article>
+        <article><b>THE NOW</b><p>Still collecting memories. More chapters ahead.</p></article>
+      </div>
+      <p class="tiny">Edit these timeline moments in index.html to add your real memories and dates.</p>
+    </section>
+
+    <section class="section letter"><p class="eyebrow">One last thing</p><h2>Dear <span>Ruhi,</span></h2><p>Thanks for being exactly who you are: funny, unforgettable, and wonderfully one of a kind. This little corner of the internet is a reminder that you matter and our friendship is something I treasure. Keep being you. 💗</p><h3>— Your favourite human (obviously) 😌</h3></section>
+    <footer>Made with 💗, a little chaos, and lots of appreciation. <br>RUHI — HER LITTLE UNIVERSE</footer>
+  </main>
+  <div id="giftPopup" class="popup hidden" role="dialog" aria-modal="true"><div class="popup-card"><button id="closePopup" class="close" aria-label="Close">×</button><div id="popupContent"></div></div></div>
+  <script src="script.js"></script>
+</body>
+</html>
